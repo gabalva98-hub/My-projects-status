@@ -33,6 +33,7 @@ Some of these projects already have public patches, while others are still under
 | Hero Senki: Project Olympus | SNES (within Lost Heroes 2) | EN / ES | :green_circle: Included bonus translation; experimental |
 | Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: Active development |
 | Shounen Sunday & Shounen Magazine - White Comic | Nintendo DS | EN / ES | :green_circle: Public patch — v0.7.1 |
+| SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Active development |
 
 
 **EN** = English · **ES** = Latin American Spanish
@@ -221,6 +222,14 @@ The public patch includes translated interface graphics, revised fonts, battle d
 The original game was designed for stylus input. The patch adds D-pad running, R + D-pad walking, and A for available interactions and dialogue advancement. The original stylus controls remain available and take priority; combat and menus remain primarily touch-based. Both language builds reached the title screen in melonDS 1.1.
 
 [Project repository and downloads](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-)
+
+
+### SD Gundam G Generation DS (Nintendo DS)
+
+**Languages:** English and Latin American Spanish  
+**Status:** Active development; no public patch yet
+
+Work has begun on the first G Generation title for Nintendo DS. A Latin font and variable-width text rendering have been implemented, and scenario dialogue is being translated and integrated in both languages. The current internal build has 3,526 of 28,788 scenario text blocks integrated per language. Editorial review and in-game testing remain pending.
 
 ---
 
