@@ -207,9 +207,6 @@ After working on Lost Heroes 2, I also started working on the first game for Nin
 
 The current focus is translation, menu and graphical adjustments, combat and reserve-action screens, and consistent character, enemy and attack terminology. I am also working on the game's music options, with vocal tracks now confirmed to play, and checking that character and enemy names follow established franchise terminology in both language versions.
 
----
-
-## 3. Other active translation projects
 
 ### Shounen Sunday & Shounen Magazine - White Comic (Nintendo DS)
 
@@ -223,9 +220,11 @@ The public patch includes translated interface graphics, revised fonts, battle d
 
 The original game was designed for stylus input. The patch adds D-pad running, R + D-pad walking, and A for available interactions and dialogue advancement. The original stylus controls remain available and take priority; combat and menus remain primarily touch-based. Both language builds reached the title screen in melonDS 1.1.
 
+[Project repository and downloads](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-)
+
 ---
 
-## 4. Testing and future updates
+## 3. Testing and future updates
 
 My main priority going forward is to improve the quality and stability of the projects that are already available while continuing work on the games that are still in development.
 
@@ -242,7 +241,7 @@ If you find an issue in any of my projects, please include the game, patch versi
 
 Most of these projects use AI-assisted translation and technical workflows, followed by editing, contextual review and playtesting. The Labyrinth projects are adaptations of existing official English localizations. I want to be clear that neither translated coverage nor automated validation replaces actual gameplay testing.
 
-## 5. Thanks and closing words
+## 4. Thanks and closing words
 
 I would like to thank **Wakabayashy**, my partner in the Workshop, and everyone who has been helping with testing, reporting bugs, checking terminology, or simply following the projects and providing feedback.
 
