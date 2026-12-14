@@ -16,6 +16,8 @@ Some of these projects already have public patches, while others are still under
 
 ---
 
+**IMPORTANT — Browser compatibility:** The HTML patchers may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 ## Project overview
 
 | Game | Platform | Language | Current status |
