@@ -29,7 +29,7 @@ Algunos de estos proyectos ya cuentan con parches públicos, mientras que otros 
 | [Super Robot Wars UX](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Parche público — v0.9.0; revisión en curso |
 | [Super Robot Wars BX](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Parche público — v0.9.0-DLC4 |
 | Supa Robo Gakuen | Nintendo DS | EN / ES | :yellow_circle: Completo — a la espera de la beta cerrada |
-| [Labyrinth of Refrain: Coven of Dusk](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port) | PS Vita | Inglés | :green_circle: Adaptación pública del guion — R24 (versión de prueba) |
+| [Labyrinth of Refrain: Coven of Dusk](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port) | PS Vita | Inglés | :green_circle: Adaptación pública del guion — R24 |
 | [Labyrinth of Galleria: The Moon Society](https://github.com/gabalva98-hub/Labyrinth-of-Galleria-PS-Vita-Official-English-Script-Port) | PS Vita | Inglés | :green_circle: Adaptación pública del guion — V71 |
 | [D+VINE [LUV]](https://github.com/gabalva98-hub/D-Vine-Luv-Dreamcast-English-and-Spanish-Translation---AI-Assisted) | Dreamcast | EN / ES | :green_circle: Beta pública — v0.7.0 |
 | [Super Hero Generation: Special Sound Edition](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted) | PS Vita | EN / ES | :green_circle: Beta pública — v0.7.1 |
@@ -119,7 +119,7 @@ La traducción está completa en ambos idiomas. Las pruebas de la beta cerrada t
 ### Labyrinth of Refrain: Coven of Dusk (PS Vita)
 
 **Idioma:** inglés  
-**Versión pública:** [R24 (versión de prueba)](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port/releases/tag/R24) · [Repositorio del proyecto](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port)  
+**Versión pública:** [R24](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port/releases/tag/R24) · [Repositorio del proyecto](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port)  
 **Estado:** adaptación pública del guion en inglés; mejoras visuales y técnicas
 
 Este proyecto adapta la localización oficial existente en inglés a la versión japonesa original de PS Vita, conservando los controles, las convenciones de la interfaz y las diferencias de jugabilidad propias de Vita.
