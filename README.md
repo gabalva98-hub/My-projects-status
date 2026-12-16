@@ -6,7 +6,7 @@
 
 Hello everyone!
 
-I've updated the patches for Super Robot Wars UX, Super Robot Wars BX and Lost Heroes 2. Supa Robo Gakuen is complete and waiting for closed beta testing. I've also added separate progress reports for both SD Gundam G Generation games on Nintendo DS.
+Super Robot Wars K 0.9.3 is available in English and Latin American Spanish. The bilingual edition of Super Robot Wars L is still in testing. I've also updated UX, BX and Lost Heroes 2. Supa Robo Gakuen is complete and awaiting closed beta.
 
 Since I am working on multiple games at the same time, I wanted to put together a single overview of my projects, their current status, what has been accomplished, and what still needs to be done.
 
@@ -22,8 +22,8 @@ Some of these projects already have public patches, while others are still under
 
 | Game | Platform | Language | Current status |
 | :--- | :--- | :--- | :--- |
-| Super Robot Wars K | Nintendo DS | English | :green_circle: Public patch — v0.9.2F; maintenance ongoing |
-| Super Robot Wars L | Nintendo DS | English | :green_circle: Public patch — v0.9.0 |
+| Super Robot Wars K | Nintendo DS | EN / ES | :green_circle: Public patch — v0.9.3 |
+| Super Robot Wars L | Nintendo DS | EN / ES | :green_circle: English v0.9.0 available · EN / ES build P55 in testing |
 | Super Robot Wars UX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0; review ongoing |
 | Super Robot Wars BX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0-DLC4 |
 | Supa Robo Gakuen | Nintendo DS | EN / ES | :yellow_circle: Complete — awaiting closed beta |
@@ -33,7 +33,7 @@ Some of these projects already have public patches, while others are still under
 | Super Hero Generation: Special Sound Edition | PS Vita | EN / ES | :green_circle: Public beta — v0.7.1 |
 | Lost Heroes 2: Premium Edition | Nintendo 3DS | EN / ES | :green_circle: Public beta — v0.7.1-D14 |
 | Hero Senki: Project Olympus | SNES (within Lost Heroes 2) | EN / ES | :green_circle: Included bonus translation; experimental |
-| Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: Active development |
+| Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: v0.7.0 patcher prepared — release pending |
 | Shounen Sunday & Shounen Magazine - White Comic | Nintendo DS | EN / ES | :green_circle: Public patch — v0.7.1 |
 | SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Editorial review and playtesting |
 | SD Gundam G Generation Cross Drive | Nintendo DS | EN / ES | :yellow_circle: Translation in progress |
@@ -51,11 +51,13 @@ Some of these projects already have public patches, while others are still under
 
 ### Super Robot Wars K (Nintendo DS)
 
-**Language:** English  
-**Public release:** v0.9.2F  
+**Languages:** English and Latin American Spanish  
+**Public release:** [v0.9.3](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/releases/tag/0.9.3)  
 **Status:** Playtesting, graphical improvements and maintenance
 
-K has received a considerable amount of attention recently. One of the most important fixes was the issue that caused Kira's portrait and name to appear incorrectly during certain support attacks involving Stargazer and King Gainer.
+Version 0.9.3 includes the complete story and battle dialogue in both languages. Menus and commands remain in English. You can choose the patcher language separately from the game translation.
+
+Two experimental options are available in either language. You can import custom battle music from MP3, WAV or a prepared KBGM ZIP. You can also hold A to speed up battle animations without changing the music speed. Both options are off by default.
 
 The move to native one-byte ASCII text and a variable-width font also allowed us to restore previously shortened dialogue and improve a large number of names and descriptions without unnecessarily increasing the size of the text data.
 
@@ -63,17 +65,18 @@ Other recent improvements include cleaner deployment menus, restored character s
 
 We have also started correcting certain graphical defects that were present even in the original Japanese game. An example is Solvrias Rex, where parts of an arm were incorrectly displayed over the chest. Further effects and activation graphics are being investigated.
 
-Hotfix work for v0.9.2F and subsequent fixes has focused on further interface labels, combat dialogue and graphical effects. I would like to continue improving the remaining details rather than treating the project as finished simply because the game can be completed in English.
+The patch also fixes the incorrect appearance of Kira's portrait and name during certain support attacks involving Stargazer and King Gainer.
 
 A special thanks to **FieryBlitz**, who recently joined as a tester. His attention to small graphical and interface details has already been very helpful. Thanks also to **Theoldnile, Maxcore, Rowlet3196, FeatheredFaye** and **Ziegfried**, who completed a full playthrough.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Translation---AI-Assisted)
+[Project repository and downloads](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted)
 
 ### Super Robot Wars L (Nintendo DS)
 
-**Language:** English  
-**Public release:** v0.9.0  
-**Status:** Playtesting and maintenance
+**Public release:** v0.9.0 in English  
+**In testing:** P55 in English and Latin American Spanish
+
+The development build includes story and battle dialogue in both languages, with English menus. It also supports optional custom battle music. These changes are still in testing and have no public release number yet.
 
 L has benefited from many of the technical improvements developed for K, including native ASCII handling, a variable-width font, improved text layout and expanded names and descriptions.
 
@@ -119,7 +122,7 @@ The translation is complete in both languages. Closed beta testing has yet to be
 ### Labyrinth of Refrain: Coven of Dusk (PS Vita)
 
 **Language:** English  
-**Public release:** R24 (test release)  
+**Public release:** [R24 (test release)](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port/releases/tag/R24)  
 **Status:** Public English script port; visual and technical polish
 
 This project adapts the existing official English localization to the original Japanese PS Vita release, while keeping the Vita controls, interface conventions and gameplay differences intact.
@@ -128,7 +131,7 @@ Most of the work at this point involves improving presentation: font rendering, 
 
 The aim is to make the experience feel as natural as possible on the Vita, rather than simply inserting text from another platform without considering the differences between the versions.
 
-[Project repository and downloads](https://gitlab.com/gabalva98/labyrinth-of-refrain-ps-vita-official-english-script-port/-/tree/main)
+[Project repository and downloads](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port)
 
 ### Labyrinth of Galleria: The Moon Society (PS Vita)
 
@@ -161,7 +164,7 @@ There are still text-layout issues to investigate, so additional feedback from p
 ### Super Hero Generation: Special Sound Edition (PS Vita)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** v0.7.1  
+**Public release:** [v0.7.1](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted/releases/tag/0.7.1)  
 **Status:** Public beta; graphical and linguistic review
 
 The extracted story script and all 260 catalog biographies have been translated in both languages. Work has also covered the Hero Quests, unit and attack names, objectives, descriptions, menus and graphics.
@@ -200,17 +203,15 @@ Recent improvements have focused on missing conversations, small-font readabilit
 ### Lost Heroes (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish, with particular attention to the Spanish version  
-**Status:** Active development
+**Status:** v0.7.0 prepared for release
 
-After working on Lost Heroes 2, I also started working on the first game for Nintendo 3DS. Some of the knowledge and tools developed for the sequel can be adapted here, although its story and game-specific resources require separate work.
-
-The current focus is translation, menu and graphical adjustments, combat and reserve-action screens, and consistent character, enemy and attack terminology. I am also working on the game's music options, with vocal tracks now confirmed to play, and checking that character and enemy names follow established franchise terminology in both language versions.
+I've prepared the 0.7.0 offline patcher and installation guides in English and Latin American Spanish. Vocal tracks have played successfully in testing. I'm still checking the combat and reserve-action screens, graphics and terminology before release.
 
 
 ### Shounen Sunday & Shounen Magazine - White Comic (Nintendo DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** v0.7.1  
+**Public release:** [v0.7.1](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-/releases/tag/0.7.1)  
 **Status:** Public patch; ongoing quality review
 
 White Comic is a large crossover and has taken Gakuen's place in my active translation workflow. The text translation stage is complete in both languages, using a continuously updated glossary to keep terminology consistent across the many series represented in the game.
