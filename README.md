@@ -22,19 +22,19 @@ Some of these projects already have public patches, while others are still under
 
 | Game | Platform | Language | Current status |
 | :--- | :--- | :--- | :--- |
-| Super Robot Wars K | Nintendo DS | EN / ES | :green_circle: Public patch — v0.9.3 |
-| Super Robot Wars L | Nintendo DS | EN / ES | :green_circle: English v0.9.0 available · EN / ES build P55 in testing |
-| Super Robot Wars UX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0; review ongoing |
-| Super Robot Wars BX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0-DLC4 |
+| [Super Robot Wars K](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted) | Nintendo DS | EN / ES | :green_circle: Public patch — v0.9.3 |
+| [Super Robot Wars L](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted) | Nintendo DS | EN / ES | :green_circle: English v0.9.0 available · EN / ES build P55 in testing |
+| [Super Robot Wars UX](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0; review ongoing |
+| [Super Robot Wars BX](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0-DLC4 |
 | Supa Robo Gakuen | Nintendo DS | EN / ES | :yellow_circle: Complete — awaiting closed beta |
-| Labyrinth of Refrain: Coven of Dusk | PS Vita | English | :green_circle: Public script port — R24 (test release) |
-| Labyrinth of Galleria: The Moon Society | PS Vita | English | :green_circle: Public script port — V71 |
-| D+VINE [LUV] | Dreamcast | EN / ES | :green_circle: Public beta — v0.7.0 |
-| Super Hero Generation: Special Sound Edition | PS Vita | EN / ES | :green_circle: Public beta — v0.7.1 |
-| Lost Heroes 2: Premium Edition | Nintendo 3DS | EN / ES | :green_circle: Public beta — v0.7.1-D14 |
-| Hero Senki: Project Olympus | SNES (within Lost Heroes 2) | EN / ES | :green_circle: Included bonus translation; experimental |
+| [Labyrinth of Refrain: Coven of Dusk](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port) | PS Vita | English | :green_circle: Public script port — R24 (test release) |
+| [Labyrinth of Galleria: The Moon Society](https://github.com/gabalva98-hub/Labyrinth-of-Galleria-PS-Vita-Official-English-Script-Port) | PS Vita | English | :green_circle: Public script port — V71 |
+| [D+VINE [LUV]](https://github.com/gabalva98-hub/D-Vine-Luv-Dreamcast-English-and-Spanish-Translation---AI-Assisted) | Dreamcast | EN / ES | :green_circle: Public beta — v0.7.0 |
+| [Super Hero Generation: Special Sound Edition](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted) | PS Vita | EN / ES | :green_circle: Public beta — v0.7.1 |
+| [Lost Heroes 2: Premium Edition](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Public beta — v0.7.1-D14 |
+| [Hero Senki: Project Olympus](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted) | SNES (within Lost Heroes 2) | EN / ES | :green_circle: Included bonus translation; experimental |
 | Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: v0.7.0 patcher prepared — release pending |
-| Shounen Sunday & Shounen Magazine - White Comic | Nintendo DS | EN / ES | :green_circle: Public patch — v0.7.1 |
+| [Shounen Sunday & Shounen Magazine - White Comic](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-) | Nintendo DS | EN / ES | :green_circle: Public patch — v0.7.1 |
 | SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Editorial review and playtesting |
 | SD Gundam G Generation Cross Drive | Nintendo DS | EN / ES | :yellow_circle: Translation in progress |
 
@@ -52,7 +52,7 @@ Some of these projects already have public patches, while others are still under
 ### Super Robot Wars K (Nintendo DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** [v0.9.3](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/releases/tag/0.9.3)  
+**Public release:** [v0.9.3](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/releases/tag/0.9.3) · [Project repository](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted)  
 **Status:** Playtesting, graphical improvements and maintenance
 
 Version 0.9.3 includes the complete story and battle dialogue in both languages. Menus and commands remain in English. You can choose the patcher language separately from the game translation.
@@ -69,11 +69,9 @@ The patch also fixes the incorrect appearance of Kira's portrait and name during
 
 A special thanks to **FieryBlitz**, who recently joined as a tester. His attention to small graphical and interface details has already been very helpful. Thanks also to **Theoldnile, Maxcore, Rowlet3196, FeatheredFaye** and **Ziegfried**, who completed a full playthrough.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted)
-
 ### Super Robot Wars L (Nintendo DS)
 
-**Public release:** v0.9.0 in English  
+**Public release:** v0.9.0 in English · [Project repository](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted)  
 **In testing:** P55 in English and Latin American Spanish
 
 The development build includes story and battle dialogue in both languages, with English menus. It also supports optional custom battle music. These changes are still in testing and have no public release number yet.
@@ -84,12 +82,10 @@ Story and combat dialogue have received extensive review, and the latest release
 
 Many thanks to **Harrier Du Bois** for completing a playthrough and testing combination attacks against the final boss, and to **Theoldnile** for additional feedback.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/-Super-Robot-Wars-L-Nds-English-Translation-AI-Assisted)
-
 ### Super Robot Wars UX (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** [v0.9.0](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/releases/tag/0.9.0)  
+**Public release:** [v0.9.0](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/releases/tag/0.9.0) · [Project repository](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted)  
 **Status:** Public patch under review
 
 You can now replace any of 31 songs by selecting individual BCSTM files or a ZIP. The patcher updates the sound archive from your own copy of UX and keeps the original music for every track you skip. The repository includes a conversion guide and a list of filenames.
@@ -101,7 +97,7 @@ The optional DLC tool handles different mission orders and checks the files insi
 ### Super Robot Wars BX (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** [v0.9.0-DLC4](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/tag/0.9.0-DLC4)  
+**Public release:** [v0.9.0-DLC4](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/tag/0.9.0-DLC4) · [Project repository](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted)  
 **Status:** Public patch with optional custom music and experimental DLC translation
 
 **Ziegfried** completed the game on a New Nintendo 3DS and reached the normal ending. **Jonan6923** has been testing the alternate routes with the secret ending as the goal.
@@ -122,7 +118,7 @@ The translation is complete in both languages. Closed beta testing has yet to be
 ### Labyrinth of Refrain: Coven of Dusk (PS Vita)
 
 **Language:** English  
-**Public release:** [R24 (test release)](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port/releases/tag/R24)  
+**Public release:** [R24 (test release)](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port/releases/tag/R24) · [Project repository](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port)  
 **Status:** Public English script port; visual and technical polish
 
 This project adapts the existing official English localization to the original Japanese PS Vita release, while keeping the Vita controls, interface conventions and gameplay differences intact.
@@ -131,12 +127,10 @@ Most of the work at this point involves improving presentation: font rendering, 
 
 The aim is to make the experience feel as natural as possible on the Vita, rather than simply inserting text from another platform without considering the differences between the versions.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/Labyrinth-of-Refrain-PS-Vita-Official-English-Script-Port)
-
 ### Labyrinth of Galleria: The Moon Society (PS Vita)
 
 **Language:** English  
-**Public release:** V71  
+**Public release:** V71 · [Project repository](https://github.com/gabalva98-hub/Labyrinth-of-Galleria-PS-Vita-Official-English-Script-Port)  
 **Status:** Public English script port; ongoing polish
 
 Like Refrain, this project brings the official English localization to the Japanese Vita version. The story, dungeon-related text, items, abilities and many other areas have been adapted.
@@ -145,12 +139,10 @@ One important improvement was allowing long dialogue to continue onto additional
 
 There are still some interface boxes, graphical elements and text resources that need additional review. Both Labyrinth projects will continue receiving improvements as issues are found.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/Labyrinth-of-Galleria-PS-Vita-Official-English-Script-Port)
-
 ### D+VINE [LUV] (Dreamcast)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** v0.7.0  
+**Public release:** v0.7.0 · [Project repository](https://github.com/gabalva98-hub/D-Vine-Luv-Dreamcast-English-and-Spanish-Translation---AI-Assisted)  
 **Status:** Experimental public beta
 
 D+VINE [LUV] is one of my Dreamcast projects. The patch includes translated story dialogue, menus, items, equipment, magic and various graphics. Some graphics are shared in English between both language versions.
@@ -159,12 +151,10 @@ Recent work has concentrated on correcting word wrapping without breaking the ga
 
 There are still text-layout issues to investigate, so additional feedback from players is welcome.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/D-Vine-Luv-Dreamcast-English-and-Spanish-Translation---AI-Assisted)
-
 ### Super Hero Generation: Special Sound Edition (PS Vita)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** [v0.7.1](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted/releases/tag/0.7.1)  
+**Public release:** [v0.7.1](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted/releases/tag/0.7.1) · [Project repository](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted)  
 **Status:** Public beta; graphical and linguistic review
 
 The extracted story script and all 260 catalog biographies have been translated in both languages. Work has also covered the Hero Quests, unit and attack names, objectives, descriptions, menus and graphics.
@@ -173,12 +163,10 @@ The latest release includes further translated graphical labels and language-spe
 
 There are still graphical alignment issues, occasional untranslated text and text-spacing problems to address, including map graphics and text that does not fit within its allotted space. The project has been tested on real PS Vita hardware, but the latest changes and all routes still need further gameplay verification.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted)
-
 ### Lost Heroes 2: Premium Edition (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** [v0.7.1-D14](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/tag/0.7.1-D14)  
+**Public release:** [v0.7.1-D14](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/tag/0.7.1-D14) · [Project repository](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted)  
 **Status:** Public beta; ongoing review
 
 The D14 patcher adds a separate DLC option. You can choose English or Spanish for the DLC independently of the base game. Both languages passed reconstruction tests with two decrypted DLC copies. In-game DLC testing is still pending.
@@ -189,9 +177,9 @@ It comes with an offline patcher that allows players to choose their preferred l
 
 The Premium Edition also includes Hero Senki: Project Olympus, which has received its own translation work as an included experimental translation in both patcher modes. Version 0.7.1 has been tested successfully in Azahar and on real Nintendo 3DS hardware, although a reported graphical issue requires further investigation.
 
-[Project repository and downloads](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted)
-
 #### Hero Senki: Project Olympus (SNES)
+
+[Lost Heroes 2 repository](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted)
 
 **Languages:** English and Latin American Spanish  
 **Status:** Included experimental translation within Lost Heroes 2: Premium Edition
@@ -211,7 +199,7 @@ I've prepared the 0.7.0 offline patcher and installation guides in English and L
 ### Shounen Sunday & Shounen Magazine - White Comic (Nintendo DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** [v0.7.1](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-/releases/tag/0.7.1)  
+**Public release:** [v0.7.1](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-/releases/tag/0.7.1) · [Project repository](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-)  
 **Status:** Public patch; ongoing quality review
 
 White Comic is a large crossover and has taken Gakuen's place in my active translation workflow. The text translation stage is complete in both languages, using a continuously updated glossary to keep terminology consistent across the many series represented in the game.
@@ -219,8 +207,6 @@ White Comic is a large crossover and has taken Gakuen's place in my active trans
 The public patch includes translated interface graphics, revised fonts, battle dialogue layout, and a localized Nintendo DS banner. The 0.7.1 maintenance update improves five glyphs in three font sizes. Binary checks passed; visual confirmation in the affected emulator and wider gameplay review remain pending.
 
 The original game was designed for stylus input. The patch adds D-pad running, R + D-pad walking, and A for available interactions and dialogue advancement. The original stylus controls remain available and take priority; combat and menus remain primarily touch-based. Both language builds reached the title screen in melonDS 1.1.
-
-[Project repository and downloads](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-)
 
 
 ### SD Gundam G Generation DS (Nintendo DS)
