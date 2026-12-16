@@ -1,12 +1,12 @@
 # Project Status — Gyasuke
 ## All My Translation Projects Overview 
 
-**Last updated:** December 10, 2026  
+**Last updated:** December 16, 2026  
 **Gyasuke & Wakabayashy Workshop**
 
 Hello everyone!
 
-Since the November update, there has been further progress across several platforms. One project has entered closed beta, another has reached its public release, and work continues on improving the stability and presentation of the existing patches.
+I've updated the patches for Super Robot Wars UX, Super Robot Wars BX and Lost Heroes 2. Supa Robo Gakuen is complete and waiting for closed beta testing. I've also added separate progress reports for both SD Gundam G Generation games on Nintendo DS.
 
 Since I am working on multiple games at the same time, I wanted to put together a single overview of my projects, their current status, what has been accomplished, and what still needs to be done.
 
@@ -24,18 +24,19 @@ Some of these projects already have public patches, while others are still under
 | :--- | :--- | :--- | :--- |
 | Super Robot Wars K | Nintendo DS | English | :green_circle: Public patch — v0.9.2F; maintenance ongoing |
 | Super Robot Wars L | Nintendo DS | English | :green_circle: Public patch — v0.9.0 |
-| Super Robot Wars UX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.8.1; review ongoing |
-| Super Robot Wars BX | Nintendo 3DS | EN / ES | :yellow_circle: Active development and playtesting |
-| Supa Robo Gakuen | Nintendo DS | EN / ES | :yellow_circle: Translation complete — closed beta |
+| Super Robot Wars UX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0; review ongoing |
+| Super Robot Wars BX | Nintendo 3DS | EN / ES | :green_circle: Public patch — v0.9.0-DLC4 |
+| Supa Robo Gakuen | Nintendo DS | EN / ES | :yellow_circle: Complete — awaiting closed beta |
 | Labyrinth of Refrain: Coven of Dusk | PS Vita | English | :green_circle: Public script port — R24 (test release) |
 | Labyrinth of Galleria: The Moon Society | PS Vita | English | :green_circle: Public script port — V71 |
 | D+VINE [LUV] | Dreamcast | EN / ES | :green_circle: Public beta — v0.7.0 |
 | Super Hero Generation: Special Sound Edition | PS Vita | EN / ES | :green_circle: Public beta — v0.7.1 |
-| Lost Heroes 2: Premium Edition | Nintendo 3DS | EN / ES | :green_circle: Public beta — v0.7.1 |
+| Lost Heroes 2: Premium Edition | Nintendo 3DS | EN / ES | :green_circle: Public beta — v0.7.1-D14 |
 | Hero Senki: Project Olympus | SNES (within Lost Heroes 2) | EN / ES | :green_circle: Included bonus translation; experimental |
 | Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: Active development |
 | Shounen Sunday & Shounen Magazine - White Comic | Nintendo DS | EN / ES | :green_circle: Public patch — v0.7.1 |
-| SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Active development |
+| SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Editorial review and playtesting |
+| SD Gundam G Generation Cross Drive | Nintendo DS | EN / ES | :yellow_circle: Translation in progress |
 
 
 **EN** = English · **ES** = Latin American Spanish
@@ -85,38 +86,31 @@ Many thanks to **Harrier Du Bois** for completing a playthrough and testing comb
 ### Super Robot Wars UX (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** v0.8.1  
-**Status:** Public patch, editorial review and graphical improvements
+**Public release:** [v0.9.0](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/releases/tag/0.9.0)  
+**Status:** Public patch under review
 
-UX is now at a stage where the focus is increasingly on finding remaining Japanese text, improving consistency and correcting smaller presentation issues. Story dialogue, battle dialogue, graphics and menus have all received substantial work. The shared system interface currently uses English.
+You can now replace any of 31 songs by selecting individual BCSTM files or a ZIP. The patcher updates the sound archive from your own copy of UX and keeps the original music for every track you skip. The repository includes a conversion guide and a list of filenames.
 
-There is also an ongoing contextual review of the battle dialogue in both languages, with particular attention to character personalities, terminology and the way each character speaks.
+The optional DLC tool handles different mission orders and checks the files inside the decrypted CIA. Both game languages use English menus, DLC catalog entries and mission objectives.
 
-A full playthrough has been completed by **Marl**, and the patch has also been tested on real Nintendo 3DS hardware. Alternate routes, optional content and individual battle combinations still require further testing.
-
-Remaining Japanese graphical indicators, clipped labels and other visual details are among the current priorities.
-
-[Project repository and downloads](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted)
+**Marl** completed an earlier playthrough. The current build passed full CIA reconstruction tests in both languages. Music playback and DLC gameplay still need testing on hardware.
 
 ### Super Robot Wars BX (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish  
-**Status:** Active development, testing and DLC integration
+**Public release:** [v0.9.0-DLC4](https://github.com/gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted/releases/tag/0.9.0-DLC4)  
+**Status:** Public patch with optional custom music and experimental DLC translation
 
-BX is progressing steadily. **Jonan6923** and **Ziegfried** have been doing an excellent job testing the game and identifying issues that would otherwise be difficult to find without playing through it normally.
+**Ziegfried** completed the game on a New Nintendo 3DS and reached the normal ending. **Jonan6923** has been testing the alternate routes with the secret ending as the goal.
 
-Recent work has focused on crashes, including issues involving Billbine and Ranvel, as well as battle dialogue, interface consistency and text that does not fit correctly inside its original dialogue boxes. Fixes have been made for specific reported crashes, and a crash in Chapter 31 is now being investigated with additional test builds. The latest changes still need gameplay verification before these issues can be considered fully resolved.
-
-Another major part of the current work is translating the DLC scenarios in both languages. The intention is to offer DLC translation as an included experimental translation in both patcher modeser. DLC-specific menus, remaining Japanese and dialogue wrapping are still being reviewed.
-
-The goal is not just to provide translated text, but to make sure that players can actually enjoy the game without encountering avoidable crashes or broken events.
+The latest patcher checks the internal files of decrypted DLC packages and fixes the Spanish battle dialogue patch that prevented some users from rebuilding the game.
 
 ### Supa Robo Gakuen (Nintendo DS)
 
 **Languages:** English and Latin American Spanish  
-**Status:** Translation complete; closed beta
+**Status:** Complete — awaiting closed beta
 
-The translation stage is now complete and Supa Robo Gakuen has entered closed beta as a Workshop project. The language-selectable patcher is in testing, and the focus is now on gameplay feedback, interface adjustments, graphical improvements and translation consistency before a public release.
+The translation is complete in both languages. Closed beta testing has yet to begin. Once it starts, testers will check dialogue in context, interface layout and graphics during regular play.
 
 ---
 
@@ -181,10 +175,12 @@ There are still graphical alignment issues, occasional untranslated text and tex
 ### Lost Heroes 2: Premium Edition (Nintendo 3DS)
 
 **Languages:** English and Latin American Spanish  
-**Public release:** v0.7.1  
+**Public release:** [v0.7.1-D14](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted/releases/tag/0.7.1-D14)  
 **Status:** Public beta; ongoing review
 
-This is one of the newer releases. The patch covers story dialogue, side missions, menus, skills, descriptions and a substantial number of graphical elements. Subtitles have also been added to some voiced content.
+The D14 patcher adds a separate DLC option. You can choose English or Spanish for the DLC independently of the base game. Both languages passed reconstruction tests with two decrypted DLC copies. In-game DLC testing is still pending.
+
+The patch covers story dialogue, side missions, menus, skills, descriptions and a substantial number of graphical elements. Subtitles have also been added to some voiced content.
 
 It comes with an offline patcher that allows players to choose their preferred language. The project is still undergoing review, particularly graphical text, map labels, interface layout and combat presentation.
 
@@ -229,9 +225,20 @@ The original game was designed for stylus input. The patch adds D-pad running, R
 ### SD Gundam G Generation DS (Nintendo DS)
 
 **Languages:** English and Latin American Spanish  
-**Status:** Active development; no public patch yet
+**Status:** Editorial review and playtesting — no public patch yet
 
-Work has begun on the first G Generation title for Nintendo DS. A Latin font and variable-width text rendering have been implemented, and scenario dialogue is being translated and integrated in both languages. The current internal build has 3,526 of 28,788 scenario text blocks integrated per language. Editorial review and in-game testing remain pending.
+The English and Spanish translations are nearing release. I'm reviewing story and battle dialogue in context, including who is speaking and whether the wording fits the scene. The latest combat review led to 26 corrections across both languages.
+
+The patcher also supports custom music. The latest test build supports 32 kHz stereo audio and adjusts the output size to fit the tracks you select.
+
+### SD Gundam G Generation Cross Drive (Nintendo DS)
+
+**Languages:** English and Latin American Spanish  
+**Status:** Translation in progress — no public patch yet
+
+I've integrated 4,323 lines of story dialogue in each language. That includes 1,835 longer lines that previously exceeded the space available in the original game.
+
+I tested the new page breaks in an early conversation between Amuro and Char in melonDS. Narration, lists and dialogue choices still need separate checks because the game handles them differently.
 
 ---
 
