@@ -1,6 +1,8 @@
 # Project Status — Gyasuke
 ## All My Translation Projects Overview 
 
+**English** · [Español](README_ES.md)
+
 **Last updated:** December 16, 2026  
 **Gyasuke & Wakabayashy Workshop**
 
