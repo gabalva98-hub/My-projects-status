@@ -8,7 +8,7 @@
 
 Hello everyone!
 
-Super Robot Wars K 0.9.3 is available in English and Latin American Spanish. The bilingual edition of Super Robot Wars L is still in testing. I've also updated UX, BX and Lost Heroes 2. Supa Robo Gakuen is complete and awaiting closed beta.
+Super Robot Wars K 0.9.3 is available in English and Latin American Spanish. The bilingual edition of Super Robot Wars L is still in testing. I've also updated UX, BX and Lost Heroes 2, and Lost Heroes 1 v0.7.0 has now been publicly released. Supa Robo Gakuen is complete and awaiting closed beta.
 
 Since I am working on multiple games at the same time, I wanted to put together a single overview of my projects, their current status, what has been accomplished, and what still needs to be done.
 
@@ -35,7 +35,7 @@ Some of these projects already have public patches, while others are still under
 | [Super Hero Generation: Special Sound Edition](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted) | PS Vita | EN / ES | :green_circle: Public beta — v0.7.1 |
 | [Lost Heroes 2: Premium Edition](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Public beta — v0.7.1-D14 |
 | [Hero Senki: Project Olympus](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted) | SNES (within Lost Heroes 2) | EN / ES | :green_circle: Included bonus translation; experimental |
-| Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: v0.7.0 patcher prepared — release pending |
+| [Lost Heroes](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation) | Nintendo 3DS | EN / ES | :green_circle: Public patch — [v0.7.0](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/tag/v0.7.0) |
 | [Shounen Sunday & Shounen Magazine - White Comic](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-) | Nintendo DS | EN / ES | :green_circle: Public patch — v0.7.1 |
 | SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Editorial review and playtesting |
 | SD Gundam G Generation Cross Drive | Nintendo DS | EN / ES | :yellow_circle: Translation in progress |
@@ -192,10 +192,13 @@ Recent improvements have focused on missing conversations, small-font readabilit
 
 ### Lost Heroes (Nintendo 3DS)
 
-**Languages:** English and Latin American Spanish, with particular attention to the Spanish version  
-**Status:** v0.7.0 prepared for release
+**Languages:** English and Latin American Spanish  
+**Public release:** [v0.7.0](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/tag/v0.7.0) · [Project repository](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation)  
+**Status:** Initial public patch (V67-F3); maintenance and gameplay review ongoing
 
-I've prepared the 0.7.0 offline patcher and installation guides in English and Latin American Spanish. Vocal tracks have played successfully in testing. I'm still checking the combat and reserve-action screens, graphics and terminology before release.
+Lost Heroes 1 is now publicly available in English and Latin American Spanish through a single offline HTML patcher. It supports the original game and Lost Heroes Bonus Edition (recommended), with optional custom music (P02). Vocal music has played successfully in testing; the combat and reserve-action screens, graphics and terminology remain under review.
+
+**Downloads:** [Patcher EN/ES](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/download/v0.7.0/Lost_Heroes_0.7.0_Patcher_EN_ES.zip) · [Installation documentation EN/ES](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/download/v0.7.0/Lost_Heroes_0.7.0_Documentation.zip). Supply your own original Japanese game files and music; neither is distributed with the patch.
 
 
 ### Shounen Sunday & Shounen Magazine - White Comic (Nintendo DS)

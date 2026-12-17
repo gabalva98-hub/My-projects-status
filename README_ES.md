@@ -8,7 +8,7 @@
 
 ¡Hola a todos!
 
-Super Robot Wars K 0.9.3 está disponible en inglés y español latinoamericano. La edición bilingüe de Super Robot Wars L todavía está en fase de pruebas. También he actualizado UX, BX y Lost Heroes 2. Supa Robo Gakuen está completo y a la espera de su beta cerrada.
+Super Robot Wars K 0.9.3 está disponible en inglés y español latinoamericano. La edición bilingüe de Super Robot Wars L todavía está en fase de pruebas. También he actualizado UX, BX y Lost Heroes 2, y Lost Heroes 1 v0.7.0 ya está publicado. Supa Robo Gakuen está completo y a la espera de su beta cerrada.
 
 Como estoy trabajando en varios juegos al mismo tiempo, quise reunir en un solo lugar un resumen de mis proyectos, su estado actual, lo que se ha logrado y lo que aún queda por hacer.
 
@@ -35,7 +35,7 @@ Algunos de estos proyectos ya cuentan con parches públicos, mientras que otros 
 | [Super Hero Generation: Special Sound Edition](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted) | PS Vita | EN / ES | :green_circle: Beta pública — v0.7.1 |
 | [Lost Heroes 2: Premium Edition](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted) | Nintendo 3DS | EN / ES | :green_circle: Beta pública — v0.7.1-D14 |
 | [Hero Senki: Project Olympus](https://github.com/gabalva98-hub/Lost-Heroes-II-Premium-Edition-English-Spanish-Fan-Translation-AI-Assisted) | SNES (incluido en Lost Heroes 2) | EN / ES | :green_circle: Traducción adicional incluida; experimental |
-| Lost Heroes | Nintendo 3DS | EN / ES | :yellow_circle: Parcheador v0.7.0 preparado — publicación pendiente |
+| [Lost Heroes](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation) | Nintendo 3DS | EN / ES | :green_circle: Parche público — [v0.7.0](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/tag/v0.7.0) |
 | [Shounen Sunday & Shounen Magazine - White Comic](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-) | Nintendo DS | EN / ES | :green_circle: Parche público — v0.7.1 |
 | SD Gundam G Generation DS | Nintendo DS | EN / ES | :yellow_circle: Revisión editorial y pruebas de juego |
 | SD Gundam G Generation Cross Drive | Nintendo DS | EN / ES | :yellow_circle: Traducción en curso |
@@ -191,10 +191,13 @@ Las mejoras recientes se han centrado en conversaciones faltantes, la legibilida
 
 ### Lost Heroes (Nintendo 3DS)
 
-**Idiomas:** inglés y español latinoamericano, con especial atención a la versión en español  
-**Estado:** v0.7.0 preparada para su publicación
+**Idiomas:** inglés y español latinoamericano  
+**Versión pública:** [v0.7.0](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/tag/v0.7.0) · [Repositorio del proyecto](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation)  
+**Estado:** primer parche público (V67-F3); mantenimiento y revisión de jugabilidad en curso
 
-He preparado el parcheador sin conexión 0.7.0 y las guías de instalación en inglés y español latinoamericano. Las pistas vocales se han reproducido correctamente durante las pruebas. Todavía estoy revisando las pantallas de combate y de acciones de reserva, los gráficos y la terminología antes de la publicación.
+Lost Heroes 1 ya está disponible públicamente en inglés y español latinoamericano mediante un único parcheador HTML sin conexión. Es compatible con el juego original y con Lost Heroes Bonus Edition (recomendada), e incluye música personalizada opcional (P02). Las pistas vocales se han reproducido correctamente durante las pruebas; las pantallas de combate y de acciones de reserva, los gráficos y la terminología siguen en revisión.
+
+**Descargas:** [Parcheador EN/ES](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/download/v0.7.0/Lost_Heroes_0.7.0_Patcher_EN_ES.zip) · [Documentación de instalación EN/ES](https://github.com/gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation/releases/download/v0.7.0/Lost_Heroes_0.7.0_Documentation.zip). Debes proporcionar tus propios archivos del juego japonés original y de música; ninguno de ellos se distribuye con el parche.
 
 ### Shounen Sunday & Shounen Magazine - White Comic (Nintendo DS)
 
